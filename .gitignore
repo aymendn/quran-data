@@ -1,0 +1,9 @@
+# Data files belong in GitHub Releases, never in git. See README.md.
+*.zip
+*.db
+*.png
+*.jpg
+*.jpeg
+*.webp
+__pycache__/
+.DS_Store
