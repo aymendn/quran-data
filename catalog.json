@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T10:08:12Z",
+  "items": [
+    {
+      "id": "quran.hafs.high",
+      "type": "riwayah",
+      "version": 1,
+      "name": {
+        "arabic": "رواية حفص عن عاصم",
+        "english": "Hafs An Asim"
+      },
+      "numbering": "hafs",
+      "quality": "high",
+      "size": 253988105,
+      "installedSize": 267033540,
+      "sha256": "745552a6078d43529f4e78a4437ba7f3952eb0144645bc6916f52548f10d874d",
+      "content": {
+        "directory": "quran.hafs.high",
+        "pageCount": 604,
+        "pagePrefix": "",
+        "pageDigits": 1,
+        "pageExtension": "jpg"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/riwayah-v1/quran.hafs.high.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakIBOm4RkHZxtbDC5YIWN4PnL1Tzcj7dv8S9ROE"
+      ]
+    },
+    {
+      "id": "quran.hafs.low",
+      "type": "riwayah",
+      "version": 1,
+      "name": {
+        "arabic": "رواية حفص عن عاصم",
+        "english": "Hafs An Asim"
+      },
+      "numbering": "hafs",
+      "quality": "low",
+      "size": 67962758,
+      "installedSize": 72970903,
+      "sha256": "ed38e6ffe29aca6bf71082383784c3ba3367ca27f7561756094996032d796682",
+      "content": {
+        "directory": "quran.hafs.low",
+        "pageCount": 604,
+        "pagePrefix": "",
+        "pageDigits": 1,
+        "pageExtension": "jpg"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/riwayah-v1/quran.hafs.low.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakIFthCvscTSNMeqJaxw59PAuvCGWDg1d06VUof"
+      ]
+    },
+    {
+      "id": "quran.warsh.high",
+      "type": "riwayah",
+      "version": 1,
+      "name": {
+        "arabic": "رواية ورش عن نافع من طريق الأزرق",
+        "english": "Warsh An Nafi from the Path of Al-Azraq"
+      },
+      "numbering": "warsh",
+      "quality": "high",
+      "size": 140967121,
+      "installedSize": 140950427,
+      "sha256": "1ea35b445c78c563d79abcb77cadc845e37613c8a18c54f2f7eabd2791208b3e",
+      "content": {
+        "directory": "quran.warsh.high",
+        "pageCount": 604,
+        "pagePrefix": "page",
+        "pageDigits": 3,
+        "pageExtension": "png"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/riwayah-v1/quran.warsh.high.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakI4pHZeIzwJZ75pQdWN1DrmlMvytegkHqBO8C0"
+      ]
+    },
+    {
+      "id": "quran.warsh.low",
+      "type": "riwayah",
+      "version": 1,
+      "name": {
+        "arabic": "رواية ورش عن نافع من طريق الأزرق",
+        "english": "Warsh An Nafi from the Path of Al-Azraq"
+      },
+      "numbering": "warsh",
+      "quality": "low",
+      "size": 56500013,
+      "installedSize": 59166362,
+      "sha256": "f50cca471d5b027c22459a996e8351e07644031b1e837f4f0390ebf491ea07e8",
+      "content": {
+        "directory": "quran.warsh.low",
+        "pageCount": 604,
+        "pagePrefix": "",
+        "pageDigits": 1,
+        "pageExtension": "jpg"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/riwayah-v1/quran.warsh.low.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakI3yeIsCDEMzxVwLsuR7dgC4qXBp19oUvycQ68"
+      ]
+    },
+    {
+      "id": "tafsir.muyassar",
+      "type": "tafsir",
+      "version": 1,
+      "name": {
+        "arabic": "التفسير الميسر",
+        "english": "Tafsir Al-Muyassar"
+      },
+      "description": {
+        "arabic": "التفسير الميسر هو تفسير مختصر وسهل للقرآن الكريم، يهدف إلى تسهيل فهم معاني القرآن.",
+        "english": "Tafsir Al-Muyassar is a simplified and easy interpretation of the Quran, aimed at facilitating the understanding of its meanings."
+      },
+      "numbering": "hafs",
+      "size": 2129019,
+      "installedSize": 5615616,
+      "sha256": "6669ad419aa6e626e38ca5108b39d1328462481cdc3a943dc50f65196515de6c",
+      "content": {
+        "file": "tafsir.muyassar.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/tafsir-v1/tafsir.muyassar.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakIHY9jobicdz5bF2itu0IvhnURaWgVf7yZOEq3"
+      ]
+    },
+    {
+      "id": "tafsir.sa3dy",
+      "type": "tafsir",
+      "version": 1,
+      "name": {
+        "arabic": "تفسير السعدي",
+        "english": "Tafsir Al-Sa'di"
+      },
+      "description": {
+        "arabic": "تفسير السعدي هو تفسير مختصر للقرآن الكريم كتبه الشيخ عبد الرحمن السعدي.",
+        "english": "Tafsir Al-Sa'di is a concise interpretation of the Quran written by Sheikh Abdul Rahman Al-Sa'di."
+      },
+      "numbering": "hafs",
+      "size": 4009256,
+      "installedSize": 11845632,
+      "sha256": "bafdb703f249ee593095b78322a8eb666edd3a6c6ea36e9edae85e370745f51a",
+      "content": {
+        "file": "tafsir.sa3dy.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/tafsir-v1/tafsir.sa3dy.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakIjxb08I1gVakI3GXx9i80bcBpw1rPtAlCZymh"
+      ]
+    },
+    {
+      "id": "tafsir.ibnkathir",
+      "type": "tafsir",
+      "version": 1,
+      "name": {
+        "arabic": "تفسير ابن كثير",
+        "english": "Tafsir Ibn Kathir"
+      },
+      "description": {
+        "arabic": "تفسير ابن كثير هو أحد أشهر كتب التفسير في الإسلام، كتبه الإمام ابن كثير.",
+        "english": "Tafsir Ibn Kathir is one of the most famous tafsir books in Islam, written by Imam Ibn Kathir."
+      },
+      "numbering": "hafs",
+      "size": 16663699,
+      "installedSize": 61654016,
+      "sha256": "63b770a42f7ead8218e3ac8ccbc92160ad5935a798999524af48954a384f422c",
+      "content": {
+        "file": "tafsir.ibnkathir.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/tafsir-v1/tafsir.ibnkathir.zip",
+        "https://mft5lbsywk.ufs.sh/f/jOx2Si1gVakIdPfKtynV1QiulxEaLF6TBzGAYN2JqMXfRH8U"
+      ]
+    },
+    {
+      "id": "text.hafs",
+      "type": "text",
+      "version": 1,
+      "name": {
+        "arabic": "نص القرآن برواية حفص",
+        "english": "Quran text, Hafs"
+      },
+      "numbering": "hafs",
+      "size": 1410403,
+      "installedSize": 5198848,
+      "sha256": "f2fb2728161647408e153982d6fe58c73a948355a02c189b058d6900798b8052",
+      "content": {
+        "file": "text.hafs.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/text-v1/text.hafs.zip"
+      ]
+    },
+    {
+      "id": "text.warsh",
+      "type": "text",
+      "version": 1,
+      "name": {
+        "arabic": "نص القرآن برواية ورش",
+        "english": "Quran text, Warsh"
+      },
+      "numbering": "warsh",
+      "size": 1435125,
+      "installedSize": 5349376,
+      "sha256": "52a315b42342ac5c7e608a5013c9d6edaeaff7e3f9d82c23bf29a0dd06c429eb",
+      "content": {
+        "file": "text.warsh.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/text-v1/text.warsh.zip"
+      ]
+    }
+  ]
+}
