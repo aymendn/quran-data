@@ -24,7 +24,11 @@ REPO = "aymendn/quran-data"
 CATALOG = Path(__file__).resolve().parent.parent / "catalog.json"
 PAGES = 604
 VERSES = {"hafs": 6236, "warsh": 6214}
-TABLES = {"tafsir": "verses", "text": "arabic_text"}
+TABLES = {  # table, verse column, text column
+    "tafsir": ("verses", "ayah", "text"),
+    "tafsir.quranenc": ("translations", "aya", "translation"),
+    "text": ("arabic_text", "ayah", "text"),
+}
 
 
 def fail(message):
@@ -95,19 +99,30 @@ def inspect(path, kind, numbering):
         return size, {"file": db}
 
 
-def check_database(path, table, verses):
+def check_database(path, columns, verses):
+    table, ayah, text = columns
     with open(path, "rb") as f:
         if f.read(20)[18:20] != b"\x01\x01":
             fail("database is in WAL mode, run: sqlite3 FILE.db 'pragma journal_mode=delete'")
     db = sqlite3.connect(path)
     try:
-        count = db.execute(f"select count(*) from (select distinct sura, ayah from {table})").fetchone()[0]
+        count = db.execute(f"select count(*) from (select distinct sura, {ayah} from {table})").fetchone()[0]
+        empty = db.execute(f"select count(*) from {table} where trim(coalesce({text}, '')) = ''").fetchone()[0]
+        # A row with only a number points to the row that has the text
+        texts = dict(db.execute(f"select rowid, {text} from {table}"))
     except sqlite3.Error as e:
         fail(f"cannot read the '{table}' table: {e}")
     finally:
         db.close()
     if count != verses:
         fail(f"database has {count} verses, expected {verses}")
+    if empty:
+        fail(f"database has {empty} verses without text")
+    numbers = [str(t) for t in texts.values() if str(t).isdigit()]
+    if numbers and table != "verses":
+        fail(f"database has {len(numbers)} verses with a number instead of text")
+    if any(str(texts.get(int(n), n)).isdigit() for n in numbers):
+        fail("database has row numbers that do not lead to a text")
 
 
 def remote_assets(tag):
@@ -218,7 +233,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     p = commands.add_parser("publish", help="upload a zip and add it to the catalog")
     p.add_argument("file", type=Path)
-    p.add_argument("--type", required=True, choices=["riwayah", "tafsir", "text"])
+    p.add_argument("--type", required=True, choices=["riwayah", *TABLES])
     p.add_argument("--numbering", choices=sorted(VERSES), help="verse numbering the file uses")
     p.add_argument("--quality", choices=["high", "low"], help="riwayah only")
     p.add_argument("--name-ar")

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T10:08:12Z",
+  "updatedAt": "2027-01-01T18:54:56Z",
   "items": [
     {
       "id": "quran.hafs.high",
@@ -210,6 +210,29 @@
       },
       "urls": [
         "https://github.com/aymendn/quran-data/releases/download/text-v1/text.warsh.zip"
+      ]
+    },
+    {
+      "id": "tafsir.mukhtasar",
+      "type": "tafsir.quranenc",
+      "version": 1,
+      "name": {
+        "arabic": "المختصر في التفسير",
+        "english": "Al-Mukhtasar"
+      },
+      "description": {
+        "arabic": "تفسير موجز وواضح. إصدار مركز تفسير للدراسات القرآنية. المصدر: QuranEnc.com، الإصدار 1.0.0",
+        "english": "A short and clear tafsir. Published by Tafsir Center for Quranic Studies. Source: QuranEnc.com, version 1.0.0"
+      },
+      "numbering": "hafs",
+      "size": 609895,
+      "installedSize": 2097152,
+      "sha256": "3ba81a378033d27bf8e3f23c95a416e4555c1f6e9e6624916575e82b5c47a739",
+      "content": {
+        "file": "tafsir.mukhtasar.db"
+      },
+      "urls": [
+        "https://github.com/aymendn/quran-data/releases/download/tafsir.quranenc-v1/tafsir.mukhtasar.zip"
       ]
     }
   ]
